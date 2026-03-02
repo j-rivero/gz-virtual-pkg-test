@@ -1,0 +1,9 @@
+Package: libgz-cmake6-dev
+Version: 6.0.0-1
+Section: libdevel
+Priority: optional
+Architecture: all
+Provides: libgz-cmake-dev-generic
+Conflicts: libgz-cmake-dev-generic
+Maintainer: Test <test@test.org>
+Description: Dummy future Jetty stable gz-cmake6 dev package

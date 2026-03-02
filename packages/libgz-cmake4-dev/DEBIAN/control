@@ -1,0 +1,7 @@
+Package: libgz-cmake4-dev
+Version: 4.0.0-1
+Section: libdevel
+Priority: optional
+Architecture: all
+Maintainer: Test <test@test.org>
+Description: Dummy legacy Harmonic-era gz-cmake4 dev package

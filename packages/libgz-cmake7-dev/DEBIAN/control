@@ -1,0 +1,9 @@
+Package: libgz-cmake7-dev
+Version: 7.0.0-1
+Section: libdevel
+Priority: optional
+Architecture: all
+Provides: libgz-cmake-dev-generic
+Conflicts: libgz-cmake-dev-generic
+Maintainer: Test <test@test.org>
+Description: Dummy future K-release stable gz-cmake7 dev package

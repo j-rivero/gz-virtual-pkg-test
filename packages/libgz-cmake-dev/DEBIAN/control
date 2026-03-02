@@ -1,0 +1,10 @@
+Package: libgz-cmake-dev
+Version: 5.999.0-1
+Section: libdevel
+Priority: optional
+Architecture: all
+Provides: libgz-cmake-dev-generic
+Conflicts: libgz-cmake-dev-generic, libgz-cmake4-dev, libgz-cmake5-dev
+Replaces: libgz-cmake4-dev, libgz-cmake5-dev
+Maintainer: Test <test@test.org>
+Description: Dummy rotary (unversioned) gz-cmake dev package

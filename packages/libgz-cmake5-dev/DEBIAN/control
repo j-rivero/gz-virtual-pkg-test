@@ -1,0 +1,7 @@
+Package: libgz-cmake5-dev
+Version: 5.0.0-1
+Section: libdevel
+Priority: optional
+Architecture: all
+Maintainer: Test <test@test.org>
+Description: Dummy legacy Ionic-era gz-cmake5 dev package
